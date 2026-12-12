@@ -1,34 +1,42 @@
 # O Futuro do Estudo: Avatar CGI e Produtividade com IA
 
-Producao audiovisual educacional curta combinando sintese de roteiro via LLM, geracao de personagem hiper-realista e sincronia labial (lip-sync) com avatar digital gerado por Inteligencia Artificial.
+Experimento audiovisual educacional curto desenvolvido para o laboratório **"Natty or Not"** da DIO, encadeando roteirização com LLM, geração de avatar fotorrealista por IA e animação vocal com sincronização labial (*lip-sync*).
 
-## Visao geral
+## Contexto e Problema
 
-Este projeto foi desenvolvido como solucao do laboratorio **"Natty or Not"** da DIO, explorando a convergencia de multiplas ferramentas generativas de IA para a criacao de conteudos didaticos imersivos.
+O laboratório "Natty or Not" propõe explorar na prática como ferramentas generativas multimodais (texto, imagem e áudio/vídeo) podem ser encadeadas para produzir conteúdo educacional curto sem estúdio de gravação ou modelagem 3D manual.
 
-No video produzido, um avatar digital fotorrealista apresenta de forma direta como a Inteligencia Artificial pode atuar como mentora e assistente de produtividade no cotidiano de estudantes de tecnologia, acelerando a sintese de documentacoes tecnicas e a estruturacao de cronogramas de aprendizado.
+## Solução Proposta
 
-## Tecnologias e Ferramentas
+O fluxo de produção foi dividido em três etapas sequenciais:
 
-| Etapa de Producao | Tecnologia | Finalidade |
+```text
+1. Roteirização (LLM)
+   -> 2. Geração do avatar estático fotorrealista (IA de imagem)
+   -> 3. Voz sintética e sincronização labial (ferramenta de animação/lip-sync)
+   -> 4. Artefato final em vídeo vertical (ia_generativa.mp4)
+```
+
+1. **Concepção e roteiro:** mensagem curta voltada a estudantes de tecnologia: *"A inteligência artificial facilita sua vida. Ela resume artigos e cria cronogramas. É o seu assistente 24 horas. Estude de forma mais inteligente."*
+2. **Geração visual do avatar:** prompt voltado a realismo fotográfico, textura de pele, iluminação suave e expressão acolhedora.
+3. **Animação e sincronização labial:** combinação da imagem gerada com narração sintética, produzindo movimentos labiais, piscadas e microexpressões.
+
+## Etapas e Modalidades Utilizadas
+
+| Etapa de Produção | Modalidade de IA | Papel no Experimento |
 |---|---|---|
-| Roteirizacao e Copywriting | LLMs (ChatGPT / Gemini) | Estruturacao do roteiro conciso e objetivo |
-| Geracao Visual do Avatar | IA Generativa de Imagem | Criacao do personagem 3D fotorrealista com iluminacao controlada |
-| Voz Sintetica e Lip-Sync | Plataformas de Animacao e Voz | Sintese de audio vocal e sincronizacao labial automatica com o video |
-
-## Processo de Criacao
-
-1. **Concepcao e Roteirizacao:** Criacao de uma mensagem de alto impacto, sintetizada em poucos segundos para prender a atencao do espectador: *"A inteligencia artificial facilita sua vida. Ela resume artigos e cria cronogramas. E o seu assistente 24 horas. Estude de forma mais inteligente."*
-2. **Engenharia de Prompt para Imagem:** Desenvolvimento de prompt focado em realismo fotografico, renderizacao detalhada de textura de pele, iluminacao volumetrica suave e expressao facial acolhedora.
-3. **Animacao e Sincronizacao Labial:** Integracao da imagem estatica de alta definicao com a faixa de voz sintetizada, gerando os movimentos labiais, piscadas de olhos e microexpressoes naturais do personagem.
+| Roteirização | LLM (geração de texto) | Síntese do roteiro educacional curto |
+| Geração do avatar | IA generativa de imagem | Criação do personagem digital fotorrealista |
+| Voz e animação | Síntese de voz e lip-sync | Narração e sincronização facial do vídeo final |
 
 ## Resultados e Acesso
 
-O resultado final e um video fluido em formato vertical, pronto para consumo em plataformas digitais e demonstracao tecnica:
+- **Arquivo de vídeo produzido (2,5 MB, formato vertical):** [`ia_generativa.mp4`](./ia_generativa.mp4)
 
-- **Arquivo de video local:** [`ia_generativa.mp4`](./ia_generativa.mp4)
+## Decisões Técnicas e Limitações Conhecidas
 
-## Decisoes tecnicas e Aprendizados
-
-- **Encadeamento de pipelines de IA (Multimodalidade):** A criacao do artefato final exigiu a combinacao sequencial de tres modalidades distintas de inteligencia artificial (texto, imagem e audio/video), demonstrando a viabilidade de esteiras automatizadas de geracao de conteudo.
-- **Aplicacao pratica no aprendizado continuo:** O experimento evidenciou o valor de modelos multimodais como aceleradores de estudo no suporte a sintese de documentacoes densas (como bancos de dados relacionais, SQL e arquiteturas de nuvem).
+- **Encadeamento multimodal:** demonstrou na prática como saídas de texto, imagem e áudio se conectam para gerar um artefato final coerente em poucos minutos.
+- **Limitações conhecidas:**
+  - Repositório contém apenas o vídeo final (`ia_generativa.mp4`) e esta documentação (sem código executável).
+  - Os nomes exatos das plataformas de geração de imagem/voz/lip-sync e o prompt literal usado na geração do avatar não foram registrados nos arquivos originais do experimento, limitando a reprodução exata passo a passo.
+  - O GitHub não renderiza links relativos de `.mp4` em player inline diretamente no Markdown (o link acima abre a visualização/download do arquivo no repositório).
